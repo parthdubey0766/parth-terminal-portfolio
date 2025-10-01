@@ -4,7 +4,7 @@ export const getOutput = async (command) => {
     case 'help':
       return `
 Available commands:
-- about: Learn about Shiva
+- about: Learn about Parth
 - skills: View technical skills
 - projects: See portfolio projects
 - contact: Get contact information
@@ -13,7 +13,7 @@ Available commands:
       `
     case 'about':
       return `
-Shiva Chaturvedi
+Parth
 Full-Stack Developer & Tech Enthusiast
 
 Passionate about creating innovative web applications and exploring new technologies.
@@ -41,10 +41,10 @@ Check out my GitHub for more details!
     case 'contact':
       return `
 Get in touch:
-- Email: shiva@example.com
-- LinkedIn: linkedin.com/in/shiva
-- GitHub: github.com/shiva
-- Twitter: @shiva_dev
+- Email: parth@example.com
+- LinkedIn: linkedin.com/in/parth
+- GitHub: github.com/parth
+- Twitter: @parth_dev
       `
     case 'clear':
       // Special case handled in component

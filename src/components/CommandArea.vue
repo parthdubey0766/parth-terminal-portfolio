@@ -3,14 +3,14 @@
     <div class="terminal-history" ref="historyRef">
       <div v-for="(entry, index) in history" :key="index" class="history-entry">
         <div class="command-line">
-          <span class="prompt">shiva@terminal:~$</span>
+          <span class="prompt">parth@terminal:~$</span>
           <span class="command">{{ entry.command }}</span>
         </div>
         <div class="output" v-html="entry.output"></div>
       </div>
     </div>
     <div class="terminal-input-row">
-      <span class="prompt">shiva@terminal:~$</span>
+      <span class="prompt">parth@terminal:~$</span>
       <input
         v-model="currentCommand"
         @keydown="handleKeydown"

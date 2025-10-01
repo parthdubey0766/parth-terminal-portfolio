@@ -1,4 +1,4 @@
-# Shiva's Interactive Terminal Portfolio
+# Parth's Interactive Terminal Portfolio
 
 A modern, interactive terminal-style portfolio built with Vue.js 3, featuring 3D orbital animations and a command-line interface.
 
@@ -22,7 +22,7 @@ A modern, interactive terminal-style portfolio built with Vue.js 3, featuring 3D
 ## Available Commands
 
 - `help` - Show available commands
-- `about` - Learn about Shiva
+- `about` - Learn about Parth
 - `skills` - View technical skills
 - `projects` - See portfolio projects
 - `contact` - Get contact information
@@ -39,8 +39,8 @@ A modern, interactive terminal-style portfolio built with Vue.js 3, featuring 3D
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/shiva/shiva-portfolio.git
-   cd shiva-portfolio
+   git clone https://github.com/parth/parth-terminal-portfolio.git
+   cd parth-terminal-portfolio
    ```
 
 2. Install dependencies:
@@ -91,4 +91,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Author
 
-Shiva Chaturvedi
+Parth

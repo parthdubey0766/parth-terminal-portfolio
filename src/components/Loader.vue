@@ -2,7 +2,7 @@
   <div class="loader-overlay">
     <div class="loader-content">
       <div class="loader-spinner"></div>
-      <p class="loader-text">Loading Shiva's Terminal...</p>
+      <p class="loader-text">Loading Parth's Terminal...</p>
     </div>
   </div>
 </template>

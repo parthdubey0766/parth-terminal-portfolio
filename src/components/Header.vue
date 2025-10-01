@@ -2,7 +2,7 @@
   <header class="terminal-header">
     <pre class="terminal-logo">{{ logo }}</pre>
     <p class="terminal-intro">
-      Welcome to Shiva's Interactive Terminal Portfolio<br>
+      Welcome to Parth's Interactive Terminal Portfolio<br>
       Type 'help' to see available commands
     </p>
   </header>

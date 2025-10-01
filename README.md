@@ -39,7 +39,7 @@ A modern, interactive terminal-style portfolio built with Vue.js 3, featuring 3D
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/parth/parth-terminal-portfolio.git
+   git clone https://github.com/parthdubey0766/parth-terminal-portfolio.git
    cd parth-terminal-portfolio
    ```
 
